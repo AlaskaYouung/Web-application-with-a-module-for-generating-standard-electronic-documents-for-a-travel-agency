@@ -59,7 +59,7 @@
 
 | Договор | Ваучер | Счёт |
 |---------|--------|------|
-| <img width="765" height="681" alt="image" src="https://github.com/user-attachments/assets/485ed017-e6a3-41d3-9d15-2111ba498e1e" /> <img width="797" height="258" alt="image" src="https://github.com/user-attachments/assets/b192ed3f-88d3-44cf-b69a-ffccdec3e048" />| (<img width="669" height="344" alt="image" src="https://github.com/user-attachments/assets/771d8d52-1f84-48d1-820f-402277e36809" /> | <img width="698" height="625" alt="image" src="https://github.com/user-attachments/assets/494e1669-0500-44a0-837a-943fed3a5c21" /> |
+| <img width="765" height="681" alt="image" src="https://github.com/user-attachments/assets/485ed017-e6a3-41d3-9d15-2111ba498e1e" /> <img width="797" height="258" alt="image" src="https://github.com/user-attachments/assets/b192ed3f-88d3-44cf-b69a-ffccdec3e048" />| <img width="669" height="344" alt="image" src="https://github.com/user-attachments/assets/771d8d52-1f84-48d1-820f-402277e36809" /> | <img width="698" height="625" alt="image" src="https://github.com/user-attachments/assets/494e1669-0500-44a0-837a-943fed3a5c21" /> |
 
 ### Просмотр документов
 Все сформированные документы доступны для просмотра и скачивания в разделе «Документы».
