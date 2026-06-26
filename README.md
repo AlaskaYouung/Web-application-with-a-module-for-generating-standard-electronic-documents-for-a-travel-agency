@@ -31,32 +31,37 @@
 ### Главная страница
 На главной странице представлены основные разделы системы.
 
-![Главная страница](<img width="972" height="448" alt="image" src="https://github.com/user-attachments/assets/0174aa74-a3d5-4d57-849b-b22607890aae" />)
+(<img width="972" height="448" alt="image" src="https://github.com/user-attachments/assets/0174aa74-a3d5-4d57-849b-b22607890aae" />)
 
 ### Управление клиентами
 Форма добавления нового клиента и таблица со списком всех клиентов.
 
-![Страница клиентов](<img width="955" height="467" alt="image" src="https://github.com/user-attachments/assets/4a72cd62-7c51-474c-8324-be76e5cde330" />)
+(<img width="955" height="108" alt="image" src="https://github.com/user-attachments/assets/f07bae25-6d07-41f2-99bd-7900309b2822" />)
+(<img width="955" height="467" alt="image" src="https://github.com/user-attachments/assets/4a72cd62-7c51-474c-8324-be76e5cde330" />)
 (<img width="953" height="129" alt="image" src="https://github.com/user-attachments/assets/950435d8-8fc1-4c66-9a32-34a1c4cc7b5d" />)
 
 ### Управление турами
 Форма добавления нового тура и таблица со списком всех туров.
 
-![Страница туров](screenshots/tours_page.png)
+(<img width="955" height="108" alt="image" src="https://github.com/user-attachments/assets/4d7c81b7-1a35-4f49-8e61-9e90c22a75f8" />)
+(<img width="949" height="424" alt="image" src="https://github.com/user-attachments/assets/85178c81-078e-40ce-8d43-9d575419453d" />)
+(<img width="941" height="391" alt="image" src="https://github.com/user-attachments/assets/8787d12f-c05d-45ff-96ec-1def641fd0bc" />)
 
 ### Оформление заказа
 Выбор клиента и тура из выпадающих списков, автоматический расчёт стоимости.
 
-![Оформление заказа](screenshots/order_form.png)
+(<img width="999" height="472" alt="image" src="https://github.com/user-attachments/assets/1abe69fa-b72a-4d12-9c01-0ca645f70e7c" />)
 
 ### Сформированные документы
 После оформления заказа система автоматически генерирует три документа в формате PDF.
 
+(<img width="964" height="461" alt="image" src="https://github.com/user-attachments/assets/0d495522-a625-4193-a93f-0829d86e965f" />)
+
 | Договор | Ваучер | Счёт |
 |---------|--------|------|
-| ![Договор](screenshots/contract.png) | ![Ваучер](screenshots/voucher.png) | ![Счёт](screenshots/invoice.png) |
+| (<img width="765" height="681" alt="image" src="https://github.com/user-attachments/assets/485ed017-e6a3-41d3-9d15-2111ba498e1e" />) (<img width="797" height="258" alt="image" src="https://github.com/user-attachments/assets/b192ed3f-88d3-44cf-b69a-ffccdec3e048" />)| (<img width="669" height="344" alt="image" src="https://github.com/user-attachments/assets/771d8d52-1f84-48d1-820f-402277e36809" />) | (<img width="698" height="625" alt="image" src="https://github.com/user-attachments/assets/494e1669-0500-44a0-837a-943fed3a5c21" />) |
 
 ### Просмотр документов
 Все сформированные документы доступны для просмотра и скачивания в разделе «Документы».
 
-![Список документов](screenshots/documents_page.png)
+(<img width="995" height="498" alt="image" src="https://github.com/user-attachments/assets/6f88c242-f2b5-4c54-9f82-44b9084d3e90" />)
