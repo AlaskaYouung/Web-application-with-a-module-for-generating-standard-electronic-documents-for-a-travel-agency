@@ -1,0 +1,71 @@
+cd C:\OSPanel\domains\localhost\tourism_agency
+
+
+python app.py
+
+
+pip install Flask Flask-SQLAlchemy mysql-connector-python ReportLab
+
+
+
+http://127.0.0.1:5000/
+
+
+SET FOREIGN_KEY_CHECKS = 0
+
+MySQL:
+УДаление
+USE tourism_db;
+DROP TABLE IF EXISTS documents;
+DROP TABLE IF EXISTS orders;
+DROP TABLE IF EXISTS clients;
+DROP TABLE IF EXISTS tours;
+
+Добавление
+USE tourism_db;
+
+
+CREATE TABLE clients (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    full_name VARCHAR(100) NOT NULL,
+    passport_data VARCHAR(50) NOT NULL,
+    birth_date DATE NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    email VARCHAR(50) NOT NULL,
+    address VARCHAR(255),
+    registration_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE tours (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    tour_name VARCHAR(100) NOT NULL,
+    hotel_name VARCHAR(100) NOT NULL,
+    country VARCHAR(50) NOT NULL,
+    city VARCHAR(50) NOT NULL,
+    city_start VARCHAR(50) NOT NULL,
+    start_date DATE NOT NULL,
+    end_date DATE NOT NULL,
+    price DECIMAL(10,2) NOT NULL,
+    description TEXT
+);
+
+CREATE TABLE orders (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    client_id INT NOT NULL,
+    tour_id INT NOT NULL,
+    order_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    status VARCHAR(20) DEFAULT 'pending',
+    total_amount DECIMAL(10,2) NOT NULL,
+    FOREIGN KEY (client_id) REFERENCES clients(id),
+    FOREIGN KEY (tour_id) REFERENCES tours(id)
+);
+
+CREATE TABLE documents (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    order_id INT NOT NULL,
+    doc_type VARCHAR(20) NOT NULL,
+    generation_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    document_path VARCHAR(255) NOT NULL,
+    doc_status VARCHAR(20) DEFAULT 'generated',
+    FOREIGN KEY (order_id) REFERENCES orders(id)
+);
